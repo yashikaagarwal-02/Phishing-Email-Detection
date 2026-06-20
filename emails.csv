@@ -1,0 +1,9 @@
+text,label
+"Your account has been suspended. Click here to verify immediately http://fake-bank.com",phishing
+"Congratulations! You won a lottery. Claim now!",phishing
+"Update your password immediately using this link",phishing
+"Meeting scheduled for tomorrow at 10 AM",safe
+"Please find attached the project report",safe
+"Let's have lunch tomorrow",safe
+"Your package delivery has been delayed. Track here http://tracking-update.com",phishing
+"Thank you for attending the seminar",safe
